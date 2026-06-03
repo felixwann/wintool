@@ -24,6 +24,8 @@ x86/
 *.tlog
 *.lastbuildstate
 *.AssemblyReference.cache
+publish/
+*_TemporaryKey.pfx
 
 ## NuGet
 packages/
