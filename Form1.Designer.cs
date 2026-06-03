@@ -30,34 +30,47 @@
         {
             this.components = new System.ComponentModel.Container();
             this.lockButton = new System.Windows.Forms.Button();
+            this.toolTip = new System.Windows.Forms.ToolTip(this.components);
             this.SuspendLayout();
             // 
             // lockButton
             // 
-            this.lockButton.Location = new System.Drawing.Point(60, 38);
+            this.lockButton.AccessibleName = "锁定计算机";
+            this.lockButton.BackColor = System.Drawing.Color.White;
+            this.lockButton.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lockButton.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
+            this.lockButton.FlatAppearance.BorderSize = 0;
+            this.lockButton.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(219)))), ((int)(((byte)(234)))), ((int)(((byte)(254)))));
+            this.lockButton.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
+            this.lockButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.lockButton.Image = this.CreateLockIcon();
+            this.lockButton.Location = new System.Drawing.Point(78, 36);
             this.lockButton.Name = "lockButton";
-            this.lockButton.Size = new System.Drawing.Size(160, 44);
+            this.lockButton.Size = new System.Drawing.Size(96, 96);
             this.lockButton.TabIndex = 0;
-            this.lockButton.Text = "锁定计算机";
-            this.lockButton.UseVisualStyleBackColor = true;
+            this.toolTip.SetToolTip(this.lockButton, "锁定计算机");
+            this.lockButton.UseVisualStyleBackColor = false;
             this.lockButton.Click += new System.EventHandler(this.lockButton_Click);
             // 
             // Form1
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(280, 120);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.ClientSize = new System.Drawing.Size(252, 168);
             this.Controls.Add(this.lockButton);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
+            this.MinimizeBox = false;
             this.Name = "Form1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Windows 工具";
+            this.Text = "锁定计算机";
             this.ResumeLayout(false);
         }
 
         #endregion
 
         private System.Windows.Forms.Button lockButton;
+        private System.Windows.Forms.ToolTip toolTip;
     }
 }
 
