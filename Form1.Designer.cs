@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.components = new System.ComponentModel.Container();
             this.lockButton = new System.Windows.Forms.Button();
             this.toolTip = new System.Windows.Forms.ToolTip(this.components);
@@ -43,7 +44,6 @@
             this.lockButton.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(219)))), ((int)(((byte)(234)))), ((int)(((byte)(254)))));
             this.lockButton.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
             this.lockButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.lockButton.Image = this.CreateLockIcon();
             this.lockButton.Location = new System.Drawing.Point(78, 36);
             this.lockButton.Name = "lockButton";
             this.lockButton.Size = new System.Drawing.Size(96, 96);
@@ -59,6 +59,7 @@
             this.ClientSize = new System.Drawing.Size(252, 168);
             this.Controls.Add(this.lockButton);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "Form1";

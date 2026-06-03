@@ -20,6 +20,7 @@ namespace wintool
         public Form1()
         {
             InitializeComponent();
+            this.lockButton.Image = CreateLockIcon();
         }
 
         private Image CreateLockIcon()
